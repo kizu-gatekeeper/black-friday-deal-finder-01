@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealVerdict — Real Black Friday 2026 Deals, Checked</title>
+<meta name="description" content="42 real Black Friday and Cyber Monday 2026 deals, each checked on 27 Nov 2026 with sale price, usual price, and a verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Black Friday 2026 &middot; Cyber Monday 30 Nov</p>
+    <h1>Deal<span class="accent">Verdict</span></h1>
+    <p class="tagline">Every deal below was found and checked by an agent on <strong>Friday 27 November 2026</strong> — sale price, usual price, and a verdict on whether it is really a deal. Prices move fast on Black Friday; confirm at checkout.</p>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+
+<nav class="controls wrap" aria-label="Find deals">
+  <div class="search-row">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <label class="select">
+      <span class="visually-hidden">Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="select">
+      <span class="visually-hidden">Minimum discount</span>
+      <select id="min-discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="select">
+      <span class="visually-hidden">Sort deals</span>
+      <select id="sort">
+        <option value="discount">Biggest % off</option>
+        <option value="saved">Biggest $ saved</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <label class="toggle">
+      <input id="real-only" type="checkbox">
+      <span>Real deals only (New low + Great deal)</span>
+    </label>
+  </div>
+  <div class="chips" id="categories" role="group" aria-label="Category"></div>
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+</nav>
+
+<main class="wrap" id="app"></main>
+
+<section class="wrap method" id="method">
+  <h2>How the verdict works</h2>
+  <p>Each deal carries a verdict built from two things: the cut against its usual price, and what deals sources reported about its price history.</p>
+  <ul class="verdict-key">
+    <li><span class="badge v-new">New low</span> — the lowest price ever reported for this item.</li>
+    <li><span class="badge v-great">Great deal</span> — a deep cut, at or near its historic low.</li>
+    <li><span class="badge v-fair">Fair deal</span> — a real saving at a typical sale level.</li>
+    <li><span class="badge v-thin">Thin cut</span> — a small discount; only buy if you need it now.</li>
+  </ul>
+  <h3>What counts as a "usual price"?</h3>
+  <p>The usual price is the store's list price or the price the item typically sold at before the sale, as the reporting source gave it. Where a "was" price is only a list price the item rarely sold at — the TCL QM8L television, for example — the card says so plainly. A deal is never judged on its percentage alone: a 60% cut from an inflated list price can be worse than a 20% cut from a price the item actually sold at yesterday.</p>
+  <h3>Where the prices came from</h3>
+  <p>Prices were read on 27 November 2026 from the stores' own Black Friday releases and from deals reporting that names the store: The Verge's best-deals list, Best Buy's Black Friday release, Product Bible's Amazon list, TradingView / Benzinga's tech roundup, Yahoo Shopping's live roundup, CNN Underscored's beauty list, and Walmart's and Amazon's own deal pages. Every card names its source and the time it was checked. Links go to the store's search for the exact product name, because store product URLs change during the sale.</p>
+  <p class="note">DealVerdict is an independent guide. It is not affiliated with Amazon, Walmart, Best Buy, Target, Nordstrom, Sephora, Newegg, Hulu or HBO Max, and it earns nothing from the links on this page.</p>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>DealVerdict — 43 deals checked Friday 27 November 2026, 11:30 UTC. Built for the make.fun "Build the best real Black Friday deal finder" bounty. Prices change during the sale; the price at checkout is the price that counts.</p>
+    <p><a href="#method">How the verdict works</a></p>
+  </div>
+</footer>
+</body>
+</html>
